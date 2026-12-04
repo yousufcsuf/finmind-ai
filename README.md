@@ -25,3 +25,10 @@ distributed systems and intelligent payment recommendations.
 ## Project Status
 
 Under active development.
+
+## Engineering Objectives
+
+- Scalable backend architecture
+- Reliable financial transactions
+- Intelligent payment recommendations
+- Production-grade security
